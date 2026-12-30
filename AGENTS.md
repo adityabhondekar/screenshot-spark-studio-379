@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the PDF-transcribed menu in `src/lib/menu.ts` as typed data so prices and categories are easy to update without changing presentation.
+- Customer ordering uses telephone and WhatsApp links only; no customer accounts, cart or payment integration.
+- Use CDN asset pointers for restaurant photography and the original PDF to keep the repository lightweight.
